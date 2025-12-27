@@ -1,0 +1,2 @@
+# Step-by-Step-Stock-Market-Course-for-Absolute-Beginners
+Starting your journey in investing can feel overwhelming, but a step-by-step stock market course for absolute beginners provides the perfect roadmap to build confidence and knowledge from the ground up. This course is designed to simplify complex concepts like stocks, shares, market trends, and investment strategies, making them easy to understand 
